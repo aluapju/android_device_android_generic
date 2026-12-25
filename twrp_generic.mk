@@ -9,13 +9,13 @@
 $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 
 # Inherit some common Omni stuff.
-$(call inherit-product, vendor/omni/config/common.mk)
+$(call inherit-product, vendor/twrp/config/common.mk)
 
 # Inherit from generic device
 $(call inherit-product, device/android/generic/device.mk)
 
 PRODUCT_DEVICE := generic
-PRODUCT_NAME := omni_generic
+PRODUCT_NAME := twrp_generic
 PRODUCT_BRAND := google
 PRODUCT_MODEL := mainline
 PRODUCT_MANUFACTURER := android
