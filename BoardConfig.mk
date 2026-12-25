@@ -94,3 +94,10 @@ TW_EXTRA_LANGUAGES := true
 TW_SCREEN_BLANK_ON_BOOT := true
 TW_INPUT_BLACKLIST := "hbtp_vm"
 TW_USE_TOOLBOX := true
+
+# Reduce ramdisk size to fit within 24MB boot partition
+BOARD_RAMDISK_USE_LZMA := true
+TW_EXTRA_LANGUAGES := false
+TW_NO_SCREEN_BLANK := true
+TW_EXCLUDE_APEX := true
+TW_EXCLUDE_TWRPAPP := true
