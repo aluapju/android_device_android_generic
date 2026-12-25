@@ -6,9 +6,9 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/twrp_generic.mk
+    $(LOCAL_DIR)/twrp_s4.mk
 
 COMMON_LUNCH_CHOICES := \
-    twrp_generic-user \
-    twrp_generic-userdebug \
-    twrp_generic-eng
+    twrp_s4-user \
+    twrp_s4-userdebug \
+    twrp_s4-eng

@@ -12,10 +12,10 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 $(call inherit-product, vendor/twrp/config/common.mk)
 
 # Inherit from generic device
-$(call inherit-product, device/android/generic/device.mk)
+$(call inherit-product, device/android/s4/device.mk)
 
-PRODUCT_DEVICE := generic
-PRODUCT_NAME := twrp_generic
+PRODUCT_DEVICE := s4
+PRODUCT_NAME := twrp_s4
 PRODUCT_BRAND := google
 PRODUCT_MODEL := mainline
 PRODUCT_MANUFACTURER := android
