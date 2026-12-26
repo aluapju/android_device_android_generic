@@ -7,6 +7,10 @@
 
 LOCAL_PATH := device/android/s4
 
+# Copy MT6739 USB gadget init script for fastbootd
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/recovery/root/init.recovery.mt6739.rc:$(TARGET_COPY_OUT_RECOVERY)/root/init.recovery.mt6739.rc
+
 # Dynamic partitions & fastbootd
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
 PRODUCT_PACKAGES += \
